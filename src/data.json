@@ -11,8 +11,8 @@
     "subtitle": "Curious about ideas, people and the world. This is where I collect what I learn along the way.",
 
     "bio": [
-      "I am a recent graduate of IIT Kanpur with a curiosity that extends far beyond any single field. While technology remains one of my primary interests, I am equally drawn to books, music, philosophy, and the ideas that shape how we understand ourselves and the world.",
-      "I enjoy building systems, solving difficult problems, and learning how complex things work. Over the years, that curiosity has led me through software, machine learning, robotics, writing, and music. I have played guitar for several years and continue to find joy in both playing and listening to music.",
+      "I am a graduate of IIT Kanpur with a curiosity that extends far beyond any single field. While technology remains one of my primary interests, I am equally drawn to books, music, philosophy, and the ideas that shape how we understand ourselves and the world.",
+      "I enjoy building systems, solving problems, and learning how complex things work. Over the years, that curiosity has led me through software, machine learning, robotics, writing, and music. I have played guitar for several years and continue to find joy in both playing and listening to music.",
       "This website is my personal archive, a collection of books that influenced me, music that stayed with me, and thoughts worth preserving. It is a small record of what I have learned and what I am still trying to understand."
     ],
 
@@ -70,10 +70,10 @@
     "scrollText": "Scroll to Explore",
 
     "statusItems": [
-      "Currently listening: Pink Floyd",
+      "Currently listening: Bob Dylan",
       "Currently learning: Personal Finance",
       "Currently working: Software Development",
-      "Currently reading: The Bell Jar"
+      "Currently reading: Tuesdays With Morrie"
     ]
   },
 
@@ -84,12 +84,12 @@
     "items": [
       {
         "category": "Reading",
-        "value": "Philosophy & Fiction",
+        "value": "Self-Improvement & Philosophy",
         "icon": "📚"
       },
       {
         "category": "Listening",
-        "value": "Rock",
+        "value": "Folk",
         "icon": "🎸"
       },
       {
@@ -119,7 +119,7 @@
     {
       "year": "2022 - 2026",
       "title": "B.Tech at IIT Kanpur",
-      "description": "Began my journey in Mechanical Engineering while exploring programming, robotics, and technology."
+      "description": "Began my journey in Mechanical Engineering while exploring programming, robotics, and other technologies."
     },
     {
       "year": "2008 - 2022",
@@ -252,6 +252,16 @@
   },
 
   "books": [
+    {
+      "title": "The Bell Jar",
+      "author": "Sylvia Plath",
+      "cover": "/books/the-bell-jar.jpg",
+      "rating": 3,
+      "category": "Autobiographical Fiction",
+      "dateRead": "Dec 2026",
+      "pages": 215,
+      "note": "A haunting exploration of identity, societal expectations, mental health, and the challenges of finding one's place in the world."
+    },
     {
       "title": "Brief Answers to the Big Questions",
       "author": "Stephen Hawking",
